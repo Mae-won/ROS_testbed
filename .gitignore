@@ -1,0 +1,16 @@
+build/
+install/
+log/
+logs/
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+Module.symvers
+modules.order
+*.log
+*.bak
+*.bu
+kernel/virtual_sensor/sensor_ctl
+kernel/virtual_sensor/sensor_reader
